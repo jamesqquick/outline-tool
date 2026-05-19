@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "outline-tool",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-05-01",
+  "account_id": "e9bc21da719562a3e45d77de7dd042de",
+  "images": {
+    "binding": "IMAGES"
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+}
