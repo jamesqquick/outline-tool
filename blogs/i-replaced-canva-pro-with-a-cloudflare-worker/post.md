@@ -254,4 +254,4 @@ The full source is in the repo linked below. The live demo is at [outline-tool.e
 - [Cloudflare Images binding docs](https://developers.cloudflare.com/images/optimization/transformations/bindings/)
 - [Images features — `segment` parameter](https://developers.cloudflare.com/images/optimization/features/#segment)
 - [Workers Assets docs](https://developers.cloudflare.com/workers/static-assets/)
-- [Source code](https://github.com/your-repo/outline-tool) *(update with actual repo URL)*
+- [Source code](https://github.com/jamesqquick/outline-tool)
